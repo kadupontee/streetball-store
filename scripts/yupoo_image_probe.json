@@ -1,12 +1,17 @@
 {
-  "testedAt": "2026-12-01T00:23:57.780419+00:00",
-  "checked": 0,
+  "testedAt": "2026-12-01T16:40:34.792306+00:00",
+  "checked": 1,
   "savedLocal": 0,
   "validFiles": 0,
   "cachedTotal": 11966,
   "totalYupooProducts": 11972,
   "batchBytes": 0,
-  "errors": [],
+  "errors": [
+    {
+      "id": "YUP-259986580",
+      "reason": "HTTP Error 567: Unknown Status; Dimensoes inesperadas"
+    }
+  ],
   "pendingWithExternal": 1,
   "failedRetryLater": 1
 }
