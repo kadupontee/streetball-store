@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T21:26:42.019632+00:00",
+  "generatedAt": "2026-12-06T21:26:47.269074+00:00",
   "publishedNewImages": 0,
   "allowedDomains": [],
   "items": [
@@ -384,7 +384,7 @@
       "referenceTitle": "Camisa I Real Madrid 26/27 Infantil",
       "sources": [],
       "errors": [
-        "Fonte inacessível www.adidas.com.br: TimeoutError"
+        "Fonte inacessível www.adidas.com.br: HTTPError"
       ],
       "status": "fonte_identificada_sem_fotos"
     },
