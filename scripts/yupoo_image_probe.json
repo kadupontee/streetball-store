@@ -1,12 +1,133 @@
 {
-  "testedAt": "2026-12-17T16:57:24.970349+00:00",
-  "checked": 0,
-  "savedLocal": 0,
-  "validFiles": 0,
-  "cachedTotal": 11966,
-  "totalYupooProducts": 11972,
-  "batchBytes": 0,
-  "errors": [],
-  "pendingWithExternal": 1,
-  "failedRetryLater": 1
+  "testedAt": "2026-12-17T21:16:26.384217+00:00",
+  "checked": 500,
+  "savedLocal": 462,
+  "validFiles": 462,
+  "cachedTotal": 12428,
+  "totalYupooProducts": 12706,
+  "batchBytes": 16444738,
+  "errors": [
+    {
+      "id": "YUP-259986580",
+      "reason": "HTTP Error 567: Unknown Status; Dimensoes inesperadas"
+    },
+    {
+      "id": "YUP-267006168",
+      "reason": "HTTP Error 567: Unknown Status; HTTP Error 522: Connection Timeout with Origin Server"
+    },
+    {
+      "id": "YUP-267006070",
+      "reason": "HTTP Error 567: Unknown Status; HTTP Error 522: Connection Timeout with Origin Server"
+    },
+    {
+      "id": "YUP-267006016",
+      "reason": "HTTP Error 567: Unknown Status; HTTP Error 522: Connection Timeout with Origin Server"
+    },
+    {
+      "id": "YUP-267005783",
+      "reason": "HTTP Error 567: Unknown Status; HTTP Error 522: Connection Timeout with Origin Server"
+    },
+    {
+      "id": "YUP-267005749",
+      "reason": "HTTP Error 567: Unknown Status; HTTP Error 522: Connection Timeout with Origin Server"
+    },
+    {
+      "id": "YUP-267005742",
+      "reason": "HTTP Error 567: Unknown Status; HTTP Error 522: Connection Timeout with Origin Server"
+    },
+    {
+      "id": "YUP-267005718",
+      "reason": "HTTP Error 567: Unknown Status; HTTP Error 522: Connection Timeout with Origin Server"
+    },
+    {
+      "id": "YUP-267005660",
+      "reason": "HTTP Error 567: Unknown Status; HTTP Error 522: Connection Timeout with Origin Server"
+    },
+    {
+      "id": "YUP-267005631",
+      "reason": "HTTP Error 567: Unknown Status; HTTP Error 522: Connection Timeout with Origin Server"
+    },
+    {
+      "id": "YUP-267005575",
+      "reason": "HTTP Error 567: Unknown Status; HTTP Error 522: Connection Timeout with Origin Server"
+    },
+    {
+      "id": "YUP-267005557",
+      "reason": "HTTP Error 567: Unknown Status; HTTP Error 522: Connection Timeout with Origin Server"
+    },
+    {
+      "id": "YUP-267005502",
+      "reason": "HTTP Error 567: Unknown Status; HTTP Error 522: Connection Timeout with Origin Server"
+    },
+    {
+      "id": "YUP-267005357",
+      "reason": "HTTP Error 567: Unknown Status; HTTP Error 522: Connection Timeout with Origin Server"
+    },
+    {
+      "id": "YUP-267005341",
+      "reason": "HTTP Error 567: Unknown Status; HTTP Error 522: Connection Timeout with Origin Server"
+    },
+    {
+      "id": "YUP-267005291",
+      "reason": "HTTP Error 567: Unknown Status; HTTP Error 522: Connection Timeout with Origin Server"
+    },
+    {
+      "id": "YUP-267005266",
+      "reason": "HTTP Error 567: Unknown Status; HTTP Error 522: Connection Timeout with Origin Server"
+    },
+    {
+      "id": "YUP-267005023",
+      "reason": "HTTP Error 567: Unknown Status; HTTP Error 522: Connection Timeout with Origin Server"
+    },
+    {
+      "id": "YUP-267004561",
+      "reason": "HTTP Error 567: Unknown Status; HTTP Error 522: Connection Timeout with Origin Server"
+    },
+    {
+      "id": "YUP-267004549",
+      "reason": "HTTP Error 567: Unknown Status; HTTP Error 522: Connection Timeout with Origin Server"
+    },
+    {
+      "id": "YUP-267004398",
+      "reason": "HTTP Error 567: Unknown Status; HTTP Error 522: Connection Timeout with Origin Server"
+    },
+    {
+      "id": "YUP-267004366",
+      "reason": "HTTP Error 567: Unknown Status; HTTP Error 522: Connection Timeout with Origin Server"
+    },
+    {
+      "id": "YUP-267004305",
+      "reason": "HTTP Error 567: Unknown Status; HTTP Error 522: Connection Timeout with Origin Server"
+    },
+    {
+      "id": "YUP-267004237",
+      "reason": "HTTP Error 567: Unknown Status; HTTP Error 522: Connection Timeout with Origin Server"
+    },
+    {
+      "id": "YUP-267004181",
+      "reason": "HTTP Error 567: Unknown Status; HTTP Error 522: Connection Timeout with Origin Server"
+    },
+    {
+      "id": "YUP-267004097",
+      "reason": "HTTP Error 567: Unknown Status; HTTP Error 522: Connection Timeout with Origin Server"
+    },
+    {
+      "id": "YUP-267004079",
+      "reason": "HTTP Error 567: Unknown Status; HTTP Error 522: Connection Timeout with Origin Server"
+    },
+    {
+      "id": "YUP-267004051",
+      "reason": "HTTP Error 567: Unknown Status; HTTP Error 522: Connection Timeout with Origin Server"
+    },
+    {
+      "id": "YUP-267004038",
+      "reason": "HTTP Error 567: Unknown Status; HTTP Error 522: Connection Timeout with Origin Server"
+    },
+    {
+      "id": "YUP-267003935",
+      "reason": "HTTP Error 567: Unknown Status; HTTP Error 522: Connection Timeout with Origin Server"
+    }
+  ],
+  "pendingWithExternal": 273,
+  "failedRetryLater": 38
 }
