@@ -364892,14 +364892,14 @@
     "category": "feminino",
     "kind": "female",
     "price": 159.9,
-    "image": "https://photo.yupoo.com/james66jersey/07c94e5da1/small.jpeg",
+    "image": "/images/yupoo/266999706.webp",
     "images": [
-      "https://photo.yupoo.com/james66jersey/07c94e5da1/small.jpeg"
+      "/images/yupoo/266999706.webp"
     ],
     "source": "import_yupoo_publico",
     "importStatus": "capa_catalogo",
     "description": "Produto importado do catálogo do fornecedor. Fotos, tamanho e disponibilidade sujeitos à confirmação.",
-    "imageOrigin": "fornecedor_yupoo",
+    "imageOrigin": "cache_autorizado",
     "sizes": [
       "P",
       "M",
@@ -364911,7 +364911,8 @@
     ],
     "primary": "#ededed",
     "accent": "#2e3936",
-    "badge": ""
+    "badge": "",
+    "sourceImageUrl": "https://photo.yupoo.com/james66jersey/07c94e5da1/small.jpeg"
   },
   {
     "id": "YUP-266999694",
@@ -364978,14 +364979,14 @@
     "category": "outras",
     "kind": "fan",
     "price": 159.9,
-    "image": "https://photo.yupoo.com/james66jersey/191e72932a/small.jpeg",
+    "image": "/images/yupoo/266999667.webp",
     "images": [
-      "https://photo.yupoo.com/james66jersey/191e72932a/small.jpeg"
+      "/images/yupoo/266999667.webp"
     ],
     "source": "import_yupoo_publico",
     "importStatus": "capa_catalogo",
     "description": "Produto importado do catálogo do fornecedor. Fotos, tamanho e disponibilidade sujeitos à confirmação.",
-    "imageOrigin": "fornecedor_yupoo",
+    "imageOrigin": "cache_autorizado",
     "sizes": [
       "P",
       "M",
@@ -364997,7 +364998,8 @@
     ],
     "primary": "#ededed",
     "accent": "#2e3936",
-    "badge": ""
+    "badge": "",
+    "sourceImageUrl": "https://photo.yupoo.com/james66jersey/191e72932a/small.jpeg"
   },
   {
     "id": "YUP-266999652",
@@ -365644,14 +365646,14 @@
     "category": "europa",
     "kind": "fan",
     "price": 159.9,
-    "image": "https://photo.yupoo.com/james66jersey/97dbf926d1/small.jpeg",
+    "image": "/images/yupoo/266999339.webp",
     "images": [
-      "https://photo.yupoo.com/james66jersey/97dbf926d1/small.jpeg"
+      "/images/yupoo/266999339.webp"
     ],
     "source": "import_yupoo_publico",
     "importStatus": "capa_catalogo",
     "description": "Produto importado do catálogo do fornecedor. Fotos, tamanho e disponibilidade sujeitos à confirmação.",
-    "imageOrigin": "fornecedor_yupoo",
+    "imageOrigin": "cache_autorizado",
     "sizes": [
       "P",
       "M",
@@ -365663,7 +365665,8 @@
     ],
     "primary": "#ededed",
     "accent": "#2e3936",
-    "badge": ""
+    "badge": "",
+    "sourceImageUrl": "https://photo.yupoo.com/james66jersey/97dbf926d1/small.jpeg"
   },
   {
     "id": "YUP-266999328",
