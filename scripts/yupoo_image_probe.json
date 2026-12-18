@@ -1,12 +1,21 @@
 {
-  "testedAt": "2026-12-18T14:25:12.112754+00:00",
-  "checked": 0,
-  "savedLocal": 0,
-  "validFiles": 0,
-  "cachedTotal": 12660,
+  "testedAt": "2026-12-18T18:08:38.885322+00:00",
+  "checked": 38,
+  "savedLocal": 36,
+  "validFiles": 36,
+  "cachedTotal": 12696,
   "totalYupooProducts": 12706,
-  "batchBytes": 0,
-  "errors": [],
-  "pendingWithExternal": 41,
-  "failedRetryLater": 41
+  "batchBytes": 1056000,
+  "errors": [
+    {
+      "id": "YUP-259986580",
+      "reason": "HTTP Error 567: Unknown Status; Dimensoes inesperadas"
+    },
+    {
+      "id": "YUP-267003935",
+      "reason": "HTTP Error 567: Unknown Status; HTTP Error 522: Connection Timeout with Origin Server"
+    }
+  ],
+  "pendingWithExternal": 5,
+  "failedRetryLater": 5
 }
