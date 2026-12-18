@@ -1,25 +1,12 @@
 {
-  "testedAt": "2026-12-18T00:46:51.482541+00:00",
-  "checked": 235,
-  "savedLocal": 232,
-  "validFiles": 232,
+  "testedAt": "2026-12-18T05:58:00.144170+00:00",
+  "checked": 0,
+  "savedLocal": 0,
+  "validFiles": 0,
   "cachedTotal": 12660,
   "totalYupooProducts": 12706,
-  "batchBytes": 8400958,
-  "errors": [
-    {
-      "id": "YUP-266999706",
-      "reason": "HTTP Error 567: Unknown Status; HTTP Error 522: Connection Timeout with Origin Server"
-    },
-    {
-      "id": "YUP-266999667",
-      "reason": "HTTP Error 567: Unknown Status; HTTP Error 522: Connection Timeout with Origin Server"
-    },
-    {
-      "id": "YUP-266999339",
-      "reason": "HTTP Error 567: Unknown Status; HTTP Error 522: Connection Timeout with Origin Server"
-    }
-  ],
+  "batchBytes": 0,
+  "errors": [],
   "pendingWithExternal": 41,
   "failedRetryLater": 41
 }
