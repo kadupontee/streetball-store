@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-17T14:38:08.659639+00:00",
-  "catalogProducts": 12018,
+  "checkedAt": "2026-12-18T14:25:13.816631+00:00",
+  "catalogProducts": 12752,
   "missingAnyUsableSource": 51,
-  "supplierAlbumsInCatalog": 11972,
-  "localFilesValidated": 11966,
-  "remoteLinkNotValidatedInBrowser": 1,
-  "supplierAlbumsIndexed": 12052,
-  "withSource": 11967,
+  "supplierAlbumsInCatalog": 12706,
+  "localFilesValidated": 12660,
+  "remoteLinkNotValidatedInBrowser": 41,
+  "supplierAlbumsIndexed": 12820,
+  "withSource": 12701,
   "missingIds": [
     "SB-0001",
     "SB-0002",
@@ -61,7 +61,26 @@
     "YUP-222810623"
   ],
   "remoteExamples": [
-    "YUP-259986580"
+    "YUP-259986580",
+    "YUP-267006168",
+    "YUP-267006070",
+    "YUP-267006016",
+    "YUP-267005783",
+    "YUP-267005749",
+    "YUP-267005742",
+    "YUP-267005718",
+    "YUP-267005660",
+    "YUP-267005631",
+    "YUP-267005575",
+    "YUP-267005557",
+    "YUP-267005502",
+    "YUP-267005357",
+    "YUP-267005341",
+    "YUP-267005291",
+    "YUP-267005266",
+    "YUP-267005023",
+    "YUP-267004561",
+    "YUP-267004549"
   ],
   "method": "Local: arquivo existente e assinatura JPEG/PNG/WebP. Remoto: URL valida, sem teste de acesso do navegador. Fotos do fornecedor so sao validadas ao baixar e conferir o arquivo."
 }
