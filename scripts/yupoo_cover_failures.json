@@ -1,10 +1,6 @@
 {
   "YUP-259986580": {
-    "at": "2026-12-18T18:08:38.885322+00:00",
+    "at": "2026-12-19T13:16:41.762332+00:00",
     "reason": "HTTP Error 567: Unknown Status; Dimensoes inesperadas"
-  },
-  "YUP-267003935": {
-    "at": "2026-12-18T18:08:38.885322+00:00",
-    "reason": "HTTP Error 567: Unknown Status; HTTP Error 522: Connection Timeout with Origin Server"
   }
 }

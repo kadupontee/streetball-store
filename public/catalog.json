@@ -355729,14 +355729,14 @@
     "category": "outras",
     "kind": "fan",
     "price": 159.9,
-    "image": "https://photo.yupoo.com/james66jersey/eba71eb64a/small.jpeg",
+    "image": "/images/yupoo/267003935.webp",
     "images": [
-      "https://photo.yupoo.com/james66jersey/eba71eb64a/small.jpeg"
+      "/images/yupoo/267003935.webp"
     ],
     "source": "import_yupoo_publico",
     "importStatus": "capa_catalogo",
     "description": "Produto importado do catálogo do fornecedor. Fotos, tamanho e disponibilidade sujeitos à confirmação.",
-    "imageOrigin": "fornecedor_yupoo",
+    "imageOrigin": "cache_autorizado",
     "sizes": [
       "P",
       "M",
@@ -355748,7 +355748,8 @@
     ],
     "primary": "#ededed",
     "accent": "#2e3936",
-    "badge": ""
+    "badge": "",
+    "sourceImageUrl": "https://photo.yupoo.com/james66jersey/eba71eb64a/small.jpeg"
   },
   {
     "id": "YUP-267003923",
