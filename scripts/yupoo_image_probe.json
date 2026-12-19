@@ -1,11 +1,11 @@
 {
-  "testedAt": "2026-12-18T22:01:32.402465+00:00",
-  "checked": 3,
-  "savedLocal": 3,
-  "validFiles": 3,
+  "testedAt": "2026-12-19T01:20:26.808992+00:00",
+  "checked": 0,
+  "savedLocal": 0,
+  "validFiles": 0,
   "cachedTotal": 12699,
   "totalYupooProducts": 12706,
-  "batchBytes": 105404,
+  "batchBytes": 0,
   "errors": [],
   "pendingWithExternal": 2,
   "failedRetryLater": 2
