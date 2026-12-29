@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-28T18:12:32.782101+00:00",
-  "catalogProducts": 12752,
+  "checkedAt": "2026-12-29T15:58:15.972084+00:00",
+  "catalogProducts": 12757,
   "missingAnyUsableSource": 51,
-  "supplierAlbumsInCatalog": 12706,
-  "localFilesValidated": 12700,
+  "supplierAlbumsInCatalog": 12711,
+  "localFilesValidated": 12705,
   "remoteLinkNotValidatedInBrowser": 1,
-  "supplierAlbumsIndexed": 12820,
-  "withSource": 12701,
+  "supplierAlbumsIndexed": 12825,
+  "withSource": 12706,
   "missingIds": [
     "SB-0001",
     "SB-0002",
